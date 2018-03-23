@@ -1,5 +1,3 @@
-UL Page
-
 |Term|Definition|
 |:---|:---|
 |Persona||
