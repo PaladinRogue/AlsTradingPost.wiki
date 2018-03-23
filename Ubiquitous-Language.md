@@ -1,8 +1,9 @@
 |Term|Definition|
 |:---|:---|
+|Entity||
 |Persona||
+|User||
 |Player||
 |Admin||
 |Item||
 |Trade||
-|Entity||
