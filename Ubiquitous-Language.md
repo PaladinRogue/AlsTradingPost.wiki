@@ -2,6 +2,7 @@
 |:---|:---|
 |Entity||
 |Persona||
+|Identity||
 |User||
 |Player||
 |Admin||
