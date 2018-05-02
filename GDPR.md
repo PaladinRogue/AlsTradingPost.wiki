@@ -1,6 +1,7 @@
 **Key Questions**
 
 1. What do we collect?
+
 : SomeData is what we collect
 2. Why do we collect it?
 3. Is it secure?
