@@ -2,6 +2,7 @@ Key Questions
 ***
 
 What do we collect?
+
 Why do we collect it?
 Is it secure?
 Who can see it?
