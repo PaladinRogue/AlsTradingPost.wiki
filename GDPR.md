@@ -1,7 +1,7 @@
 **Key Questions**
 
 1. What do we collect?
-:   data
+> SomeData is what we collect
 2. Why do we collect it?
 3. Is it secure?
 4. Who can see it?
