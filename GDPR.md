@@ -1,5 +1,4 @@
-Key Questions
-***
+**Key Questions**
 
 1. What do we collect?
 2. Why do we collect it?
